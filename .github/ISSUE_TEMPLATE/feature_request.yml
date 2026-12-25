@@ -1,0 +1,19 @@
+name: Özellik Önerisi (Feature Request)
+description: VISOR için yeni bir erişilebilirlik özelliği veya iyileştirme önerin.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hangi sorunu çözüyor?
+      placeholder: "Örn. Koyu temalı e-ticaret sitelerinde..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Önerilen Çözüm
+      placeholder: VISOR’un nasıl davranmasını istersiniz?
+    validations:
+      required: true

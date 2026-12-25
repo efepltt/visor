@@ -1,0 +1,42 @@
+name: Hata Bildirimi (Bug Report)
+description: Bir web sitesinde veya VISOR eklentisinde karşılaştığınız hatayı bildirin.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Etkilenen Web Sitesi URL’si
+      placeholder: "https://ornek.com"
+    validations:
+      required: false
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Aktif VISOR Profili
+      options:
+        - Protanopia (Kırmızı Körlüğü)
+        - Deuteranopia (Yeşil Körlüğü)
+        - Tritanopia (Mavi-Sarı Körlüğü)
+        - Düşük Görme
+        - Disleksi
+        - Klavye / Motor
+        - Ekran Okuyucu / WCAG Tarama
+        - Web Sitesi (webvisor.app)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Hatanın Açıklaması
+      description: Ne olmasını bekliyordunuz ve gerçekte ne oldu?
+      placeholder: Adım adım açıklayın...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Chrome ve VISOR Sürümü
+      placeholder: "Örn. Chrome 131 · VISOR v2.1.2"
+    validations:
+      required: false

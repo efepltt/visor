@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: VISOR Resmi Web Sitesi & Planlar
+    url: https://webvisor.app
+    about: Özellikler, fiyatlandırma ve müşteri paneli.
+  - name: Güvenlik Açığı Bildirimi
+    url: https://github.com/efepltt/visor/blob/main/SECURITY.md
+    about: Güvenlik bulgularını gizli olarak support@webvisor.app adresine iletin.
